@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Completed Projects Slider</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <section class="projects">
+    <div class="projects__inner">
+
+      <!-- Вкладки над слайдером -->
+      <nav class="slider-tabs" id="sliderTabs">
+        <!-- Кнопки вкладок создаются JS -->
+      </nav>
+
+      <div class="slider">
+
+        <!-- Левая чатсь -->
+        <div class="slider__content">
+          <h2 class="slider__heading">
+            <span>COMPLETED</span><br>
+            <span>PROJECTS</span>
+          </h2>
+
+          <div class="slider__heading-line"></div>
+
+          <p class="slider__text">
+            Only a small part of the work performed by our company is presented
+            on the site. For 14 years on in the construction market we have
+            made happy more than 1000 families
+          </p>
+
+          <div class="slider__info-grid">
+            <div class="slider__info-block">
+              <div class="slider__info-label">CITY:</div>
+              <div class="slider__info-value" id="slideCity"></div>
+            </div>
+
+            <div class="slider__info-block">
+              <div class="slider__info-label">APARTMENT AREA:</div>
+              <div class="slider__info-value" id="slideArea"></div>
+            </div>
+
+            <div class="slider__info-block">
+              <div class="slider__info-label">REPAIR TIME:</div>
+              <div class="slider__info-value" id="slideTime"></div>
+            </div>
+
+            <div class="slider__info-block">
+              <div class="slider__info-label">REPAIR COST:</div>
+              <div class="slider__info-value" id="slideCost"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Правая часть -->
+        <div class="slider__visual">
+          <div class="slider__image-wrapper">
+            <img
+              src=""
+              alt="Project photo"
+              class="slider__image"
+              id="slideImage"
+            >
+          </div>
+
+          <div class="slider__controls">
+            <button
+              class="slider__arrow slider__arrow--prev"
+              id="prevBtn"
+              aria-label="Previous slide"
+              type="button"
+            >
+              &#8592;
+            </button>
+
+            <div class="slider__dots" id="sliderDots">
+              <!-- Точки создаются JS -->
+            </div>
+
+            <button
+              class="slider__arrow slider__arrow--next"
+              id="nextBtn"
+              aria-label="Next slide"
+              type="button"
+            >
+              &#8594;
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
